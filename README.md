@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B79A1&height=210&section=header&text=Sapan%20Kumar%20Das&fontSize=52&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Senior%20Software%20Engineer%20%7C%20AI%20%26%20Generative%20AI%20Architect%20in%20the%20Making&descAlignY=57&descSize=15" width="100%" alt="Sapan Kumar Das — Senior Software Engineer and AI Architect" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4B79A1&height=210&section=header&text=Sapan%20Kumar%20Das&fontSize=52&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Senior%20Software%20Engineer%20%C2%B7%20Aspiring%20Generative%20AI%20Architect%20%C2%B7%20Agentic%20Systems&descAlignY=57&descSize=15" width="100%" alt="Sapan Kumar Das — Senior Software Engineer and AI Architect"" />
 
 <a href="https://www.linkedin.com/in/sapan-das-559221120/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=15%2B+years+of+software+engineering+experience;Building+the+next+generation+of+AI-powered+applications;Agentic+AI+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+LLMOps+%C2%B7+MLOps;From+strong+software+foundations+to+AI+system+architecture" alt="Professional focus" />
